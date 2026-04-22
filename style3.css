@@ -1,0 +1,193 @@
+.about-hero {
+    padding: clamp(4rem, 8vw, 6rem) 0 clamp(2rem, 5vw, 3rem);
+    text-align: center;
+}
+
+.about-hero h1 {
+    font-size: clamp(1.7rem, 4.6vw, 2.8rem);
+    line-height: 1.25;
+    max-width: 18em;
+    margin: 0 auto 0.9rem;
+}
+
+.about-hero p {
+    color: var(--text-muted);
+    max-width: 50rem;
+    margin: 0 auto 1.35rem;
+    font-size: clamp(1rem, 2vw, 1.12rem);
+}
+
+.about-details {
+    padding: clamp(2rem, 5vw, 3.5rem) 0;
+}
+
+.mission-vision {
+    padding: clamp(2.4rem, 6vw, 4rem) 0;
+    background: rgba(0, 0, 0, 0.2);
+    border-top: 1px solid var(--card-border);
+    border-bottom: 1px solid var(--card-border);
+}
+
+.mission-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 1.25rem;
+}
+
+.info-card {
+    background: var(--card-bg);
+    border: 1px solid var(--card-border);
+    border-radius: var(--radius-lg);
+    padding: 1.5rem;
+    transition: border-color var(--transition), transform var(--transition), box-shadow var(--transition);
+}
+
+.info-card:hover {
+    border-color: rgba(43, 156, 219, 0.45);
+    transform: translateY(-4px);
+    box-shadow: var(--shadow);
+}
+
+.info-card h3 {
+    margin-bottom: 0.55rem;
+    font-size: 1.1rem;
+}
+
+.info-card p {
+    color: var(--text-muted);
+    font-size: 0.95rem;
+}
+
+.values {
+    padding: clamp(2.5rem, 6vw, 4.2rem) 0;
+}
+
+.values-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 1rem;
+}
+
+.value-item {
+    background: var(--card-bg);
+    border: 1px solid var(--card-border);
+    border-radius: var(--radius);
+    padding: 1.15rem 1.2rem;
+}
+
+.value-item h3 {
+    color: var(--primary-blue);
+    margin-bottom: 0.45rem;
+}
+
+.value-item p {
+    color: var(--text-muted);
+    font-size: 0.92rem;
+}
+
+.journey {
+    padding: clamp(2.5rem, 6vw, 4rem) 0;
+    background: rgba(0, 0, 0, 0.2);
+    border-top: 1px solid var(--card-border);
+    border-bottom: 1px solid var(--card-border);
+}
+
+.journey-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 1rem;
+}
+
+.journey-item {
+    background: var(--card-bg);
+    border: 1px solid var(--card-border);
+    border-radius: var(--radius);
+    padding: 1.1rem;
+}
+
+.journey-num {
+    width: 34px;
+    height: 34px;
+    border-radius: 50%;
+    background: linear-gradient(135deg, var(--primary-blue), var(--primary-blue-dark));
+    color: var(--white);
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: 700;
+    margin-bottom: 0.55rem;
+}
+
+.journey-item h3 {
+    margin-bottom: 0.45rem;
+    font-size: 1rem;
+}
+
+.journey-item p {
+    color: var(--text-muted);
+    font-size: 0.9rem;
+}
+
+.gallery {
+    padding: clamp(2.5rem, 6vw, 4.2rem) 0;
+}
+
+.gallery-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 1rem;
+}
+
+.gallery-item {
+    margin: 0;
+    border-radius: var(--radius-lg);
+    overflow: hidden;
+    border: 1px solid var(--card-border);
+    background: var(--card-bg);
+    transition: transform var(--transition), border-color var(--transition), box-shadow var(--transition);
+}
+
+.gallery-item:hover {
+    transform: translateY(-4px);
+    border-color: rgba(43, 156, 219, 0.45);
+    box-shadow: var(--shadow);
+}
+
+.gallery-item img {
+    width: 100%;
+    height: 240px;
+    object-fit: cover;
+}
+
+.gallery-item figcaption {
+    padding: 0.75rem 0.9rem 0.9rem;
+    color: var(--text-muted);
+    font-size: 0.9rem;
+}
+
+@media (max-width: 992px) {
+    .mission-grid {
+        grid-template-columns: 1fr 1fr;
+    }
+
+    .journey-grid {
+        grid-template-columns: 1fr 1fr;
+    }
+}
+
+@media (max-width: 768px) {
+    .mission-grid,
+    .values-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .gallery-grid {
+        grid-template-columns: 1fr;
+    }
+}
+
+@media (max-width: 520px) {
+    .journey-grid {
+        grid-template-columns: 1fr;
+    }
+}

@@ -1,0 +1,457 @@
+.services-hero {
+    padding: 120px 0 74px;
+    position: relative;
+    overflow: clip;
+}
+
+.services-hero::before,
+.services-hero::after {
+    content: "";
+    position: absolute;
+    border-radius: 50%;
+    z-index: -1;
+    filter: blur(10px);
+}
+
+.services-hero::before {
+    width: 310px;
+    height: 310px;
+    top: 26px;
+    inset-inline-start: -58px;
+    background: rgba(43, 156, 219, 0.18);
+}
+
+.services-hero::after {
+    width: 250px;
+    height: 250px;
+    inset-inline-end: -34px;
+    bottom: 30px;
+    background: rgba(255, 255, 255, 0.08);
+}
+
+.services-hero-grid {
+    display: grid;
+    grid-template-columns: minmax(0, 1.05fr) minmax(320px, 0.95fr);
+    align-items: center;
+    gap: 2rem;
+}
+
+.services-hero-copy h1 {
+    font-size: clamp(2rem, 3.8vw, 3.35rem);
+    line-height: 1.22;
+    margin: 0.8rem 0 1rem;
+}
+
+.services-hero-copy p {
+    color: var(--text-muted);
+    font-size: 1.05rem;
+}
+
+.services-hero-actions {
+    display: flex;
+    gap: 0.8rem;
+    flex-wrap: wrap;
+    margin-top: 1.5rem;
+}
+
+.services-hero-badges {
+    margin-top: 1.25rem;
+    list-style: none;
+    display: grid;
+    gap: 0.65rem;
+}
+
+.services-hero-badges li {
+    display: inline-flex;
+    width: fit-content;
+    max-width: 100%;
+    align-items: center;
+    gap: 0.5rem;
+    color: var(--text-color);
+    background: rgba(255, 255, 255, 0.05);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    border-radius: 999px;
+    padding: 0.75rem 1rem;
+}
+
+.services-hero-badges i,
+.specialty-item i {
+    color: var(--primary-blue);
+}
+
+.services-hero-media {
+    min-height: 540px;
+    border-radius: 32px;
+    position: relative;
+    overflow: hidden;
+    box-shadow: var(--shadow);
+    border: 1px solid rgba(255, 255, 255, 0.12);
+}
+
+.services-hero-media img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.services-hero-media::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(180deg, rgba(6, 14, 24, 0.14), rgba(6, 14, 24, 0.52));
+}
+
+.media-chip {
+    position: absolute;
+    z-index: 1;
+    display: grid;
+    gap: 0.18rem;
+    padding: 0.95rem 1.05rem;
+    min-width: 160px;
+    background: rgba(12, 27, 44, 0.86);
+    border: 1px solid rgba(255, 255, 255, 0.14);
+    border-radius: 18px;
+    box-shadow: 0 15px 32px rgba(0, 0, 0, 0.26);
+}
+
+.media-chip strong {
+    font-size: 1.15rem;
+}
+
+.media-chip span {
+    color: var(--text-muted);
+    font-size: 0.9rem;
+}
+
+.chip-1 {
+    top: 20px;
+    inset-inline-start: 22px;
+}
+
+.chip-2 {
+    bottom: 20px;
+    inset-inline-end: 20px;
+}
+
+.services-list,
+.journey-services,
+.faq-services {
+    padding-block: 72px;
+}
+
+.services-grid-detailed {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 1.1rem;
+}
+
+.service-card-detailed,
+.journey-services-card,
+.specialty-item,
+.faq-item {
+    background: rgba(255, 255, 255, 0.05);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    box-shadow: 0 16px 34px rgba(0, 0, 0, 0.16);
+}
+
+.service-card-detailed {
+    border-radius: 22px;
+    padding: 1.4rem;
+    transition: transform 0.35s ease, border-color 0.35s ease;
+}
+
+.service-card-detailed:hover,
+.journey-services-card:hover,
+.specialty-item:hover,
+.faq-item:hover {
+    transform: translateY(-7px);
+    border-color: rgba(43, 156, 219, 0.35);
+}
+
+.service-card-head {
+    display: flex;
+    align-items: center;
+    gap: 0.8rem;
+    margin-bottom: 0.8rem;
+}
+
+.service-icon {
+    width: 52px;
+    height: 52px;
+    border-radius: 15px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    background: rgba(43, 156, 219, 0.15);
+    color: var(--primary-blue);
+    font-size: 1.2rem;
+}
+
+.service-card-detailed p,
+.service-card-detailed li,
+.strip-copy p,
+.journey-services-card p,
+.specialty-item p,
+.faq-item p,
+.services-cta-inner p {
+    color: var(--text-muted);
+}
+
+.service-card-detailed ul {
+    margin-top: 0.95rem;
+    padding-inline-start: 1.05rem;
+    display: grid;
+    gap: 0.5rem;
+}
+
+.services-strip {
+    padding: 25px 0 70px;
+}
+
+.services-strip-inner {
+    display: grid;
+    grid-template-columns: minmax(0, 0.9fr) minmax(0, 1.1fr);
+    align-items: center;
+    gap: 1.3rem;
+    border-radius: 28px;
+    padding: 2rem;
+    background:
+        linear-gradient(135deg, rgba(43, 156, 219, 0.16), rgba(255, 255, 255, 0.05)),
+        rgba(255, 255, 255, 0.04);
+    border: 1px solid rgba(255, 255, 255, 0.12);
+}
+
+.strip-copy h2,
+.services-cta-inner h2 {
+    font-size: clamp(1.55rem, 3vw, 2.45rem);
+    margin: 0.45rem 0 0.78rem;
+}
+
+.journey-services-grid {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 1rem;
+}
+
+.journey-services-card {
+    border-radius: 22px;
+    padding: 1.2rem;
+    transition: transform 0.35s ease, border-color 0.35s ease;
+}
+
+.journey-services-card span {
+    display: inline-flex;
+    width: 52px;
+    height: 52px;
+    align-items: center;
+    justify-content: center;
+    margin-bottom: 0.75rem;
+    border-radius: 50%;
+    font-weight: 700;
+    background: linear-gradient(135deg, var(--primary-blue), var(--primary-blue-dark));
+}
+
+.specialties-section,
+.services-cta {
+    padding: 70px 0;
+}
+
+.specialties-grid {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 1rem;
+}
+
+.specialty-item {
+    border-radius: 20px;
+    text-align: center;
+    padding: 1.3rem;
+    transition: transform 0.35s ease, border-color 0.35s ease;
+}
+
+.specialty-item i {
+    font-size: 1.55rem;
+    margin-bottom: 0.7rem;
+}
+
+.faq-list {
+    display: grid;
+    gap: 0.9rem;
+    margin-top: 1.3rem;
+}
+
+.faq-item {
+    border-radius: 18px;
+    padding: 0 1rem;
+    transition: transform 0.35s ease, border-color 0.35s ease;
+}
+
+.faq-item summary {
+    list-style: none;
+    cursor: pointer;
+    font-weight: 700;
+    padding: 1rem 0;
+    position: relative;
+    padding-inline-end: 1.8rem;
+}
+
+.faq-item summary::-webkit-details-marker {
+    display: none;
+}
+
+.faq-item summary::after {
+    content: "+";
+    position: absolute;
+    inset-inline-end: 0;
+    top: 50%;
+    transform: translateY(-50%);
+    font-size: 1.3rem;
+    color: var(--primary-blue);
+}
+
+.faq-item[open] summary::after {
+    content: "-";
+}
+
+.faq-item p {
+    padding-bottom: 1rem;
+}
+
+.services-cta-inner {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 1.3rem;
+    border-radius: 28px;
+    padding: 1.9rem;
+    background:
+        radial-gradient(circle at top right, rgba(43, 156, 219, 0.24), transparent 40%),
+        rgba(255, 255, 255, 0.05);
+    border: 1px solid rgba(255, 255, 255, 0.12);
+    box-shadow: var(--shadow);
+}
+
+.services-cta-actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.8rem;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+    .media-chip {
+        animation: chipFloat 5s ease-in-out infinite alternate;
+    }
+
+    .chip-2 {
+        animation-delay: 0.7s;
+    }
+
+    .services-hero-media img {
+        animation: heroFloat 9s ease-in-out infinite alternate;
+    }
+
+    .service-card-detailed,
+    .journey-services-card,
+    .specialty-item {
+        animation: cardPulse 7s ease-in-out infinite;
+    }
+
+    .service-card-detailed:nth-child(2),
+    .service-card-detailed:nth-child(5),
+    .journey-services-card:nth-child(2),
+    .journey-services-card:nth-child(4),
+    .specialty-item:nth-child(2),
+    .specialty-item:nth-child(4) {
+        animation-delay: 1s;
+    }
+}
+
+@keyframes chipFloat {
+    0% {
+        transform: translateY(0);
+    }
+    100% {
+        transform: translateY(-10px);
+    }
+}
+
+@keyframes heroFloat {
+    0% {
+        transform: scale(1) translateY(0);
+    }
+    100% {
+        transform: scale(1.03) translateY(-7px);
+    }
+}
+
+@keyframes cardPulse {
+    0%,
+    100% {
+        box-shadow: 0 16px 34px rgba(0, 0, 0, 0.16);
+    }
+    50% {
+        box-shadow: 0 18px 38px rgba(43, 156, 219, 0.13);
+    }
+}
+
+@media (max-width: 1100px) {
+    .journey-services-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .specialties-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+
+@media (max-width: 992px) {
+    .services-hero-grid,
+    .services-strip-inner {
+        grid-template-columns: 1fr;
+    }
+
+    .services-grid-detailed {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .services-cta-inner {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+}
+
+@media (max-width: 768px) {
+    .services-hero {
+        padding-top: 95px;
+    }
+
+    .services-grid-detailed,
+    .journey-services-grid,
+    .specialties-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .services-hero-badges li {
+        width: 100%;
+        border-radius: 18px;
+    }
+}
+
+@media (max-width: 520px) {
+    .services-hero-media {
+        min-height: 380px;
+        border-radius: 24px;
+    }
+
+    .services-strip-inner,
+    .services-cta-inner,
+    .service-card-detailed,
+    .journey-services-card {
+        padding: 1.2rem;
+    }
+
+    .services-cta-actions .btn-primary,
+    .services-cta-actions .btn-outline {
+        width: 100%;
+    }
+}
